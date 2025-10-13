@@ -17,12 +17,14 @@ It includes a **Jupyter Notebook** for model development and a **Streamlit app**
   - Feature Importance Visualization
 
 
+---
+
 ## 🔹 Future Improvements
 
-**Use SMOTE or other oversampling techniques for imbalanced data**
+- **Use SMOTE or other oversampling techniques for imbalanced data**
 
-**Try XGBoost / LightGBM / Neural Networks for better accuracy**
+- **Try XGBoost / LightGBM / Neural Networks for better accuracy**
 
-**Add real-time monitoring dashboard in Streamlit**
+- **Add real-time monitoring dashboard in Streamlit**
 
-**Deploy the app online using Streamlit Cloud or Heroku**
+- **Deploy the app online using Streamlit Cloud or Heroku**
