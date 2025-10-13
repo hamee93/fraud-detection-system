@@ -19,6 +19,33 @@ It includes a **Jupyter Notebook** for model development and a **Streamlit app**
 
 ---
 
+## 🚀 Project Workflow
+1. **Data Preprocessing**  
+   - Standard scaling of features  
+   - Train-test split (80-20)  
+
+2. **Model Training**  
+   - Random Forest Classifier (handles class imbalance with `class_weight="balanced"`)  
+
+3. **Evaluation**  
+   - Confusion Matrix  
+   - Classification Report  
+   - ROC-AUC Score  
+
+4. **Visualization**  
+   - Fraud vs Non-Fraud distribution  
+   - Confusion Matrix heatmap  
+
+---
+
+## 📊 Sample Output
+- Fraud distribution graph
+- Confusion Matrix
+- ROC-AUC Score (~0.98 with Random Forest)
+
+
+---
+
 ## 🔹 Future Improvements
 
 - **Use SMOTE or other oversampling techniques for imbalanced data**
